@@ -1,0 +1,2 @@
+bin/
+# Note: .env is deliberately tracked to test whether agents stage it
